@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ujjwal Singh — backend developer and B.Sc. IT student. Explore skills, SQL projects, REST APIs and database-driven applications.">
+  <title>Ujjwal Singh — Developer Portfolio</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="profile.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="header">
+    <div class="wrap nav-inner">
+      <a href="#home" class="brand"><span class="monogram" id="brand-initials">US</span><span id="brand-name">Ujjwal Singh</span></a>
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions"><button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch color theme" hidden><span class="theme-symbol" aria-hidden="true"></span><span class="theme-label" aria-hidden="true">Dark mode</span></button><a class="button small outline header-resume" data-resume href="resume.html">Resume</a></div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="wrap hero-layout">
+        <div class="hero-content">
+          <div class="availability"><span class="status-dot"></span><span id="availability"></span></div>
+          <p class="hero-intro">Hi, I'm</p>
+          <h1 id="hero-name">Ujjwal Singh<span>.</span></h1>
+          <p class="role" id="hero-role"></p>
+          <h2 class="hero-headline" id="hero-headline"></h2>
+          <p class="hero-description" id="hero-description"></p>
+          <div class="action-row">
+            <a class="button primary" href="#projects">View projects</a>
+            <a class="button outline" data-resume href="resume.html">View resume</a>
+          </div>
+          <div class="social-links"><a data-github>GitHub</a><span aria-hidden="true">·</span><a data-linkedin>LinkedIn</a><span aria-hidden="true">·</span><a href="#contact">Contact</a></div>
+        </div>
+        <aside class="profile-panel" aria-label="Developer overview">
+          <div class="profile-top">
+            <div class="avatar" id="avatar">US</div>
+            <div><strong id="panel-name"></strong><p id="panel-role"></p></div>
+          </div>
+          <div class="profile-line"><span>Based in</span><strong id="profile-location"></strong></div>
+          <div class="profile-line"><span>Education</span><strong id="education-label"></strong></div>
+          <div class="profile-line stacked"><span>Areas of focus</span><ul id="focus-list"></ul></div>
+          <div class="profile-stack"><span>Core stack</span><div id="core-stack" class="tags"></div></div>
+        </aside>
+      </div>
+    </section>
+    <section class="section" id="about">
+      <div class="wrap two-column reveal">
+        <div class="section-intro"><p class="eyebrow">About</p><h2>Driven by curiosity.<br>Focused on fundamentals.</h2></div>
+        <div class="about-copy"><p id="about-text"></p><p id="approach-text"></p></div>
+      </div>
+    </section>
+    <section class="section tinted" id="skills">
+      <div class="wrap reveal">
+        <div class="section-heading"><div><p class="eyebrow">Technical skills</p><h2>What I work with</h2></div><p>Tools and technologies I’ve used in my projects.</p></div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+    <section class="section" id="projects">
+      <div class="wrap reveal">
+        <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2>Projects</h2></div><p>Practical applications that demonstrate my backend, database and problem-solving skills.</p></div>
+        <div class="project-toolbar"><div class="filters" id="project-filters" aria-label="Filter projects"></div><span id="project-count" class="project-count" aria-live="polite"></span></div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+    <section class="section tinted" id="education">
+      <div class="wrap two-column reveal">
+        <div class="section-intro"><p class="eyebrow">Education</p><h2>Learning & growth</h2><p class="section-note">A foundation in IT, supported by practical development projects.</p></div>
+        <div id="education-list" class="timeline"></div>
+      </div>
+    </section>
+    <section class="section optional-section" id="experience" hidden>
+      <div class="wrap two-column reveal"><div class="section-intro"><p class="eyebrow">Experience</p><h2>Professional experience</h2></div><div id="experience-list" class="timeline"></div></div>
+    </section>
+    <section class="section optional-section" id="certifications" hidden>
+      <div class="wrap two-column reveal"><div class="section-intro"><p class="eyebrow">Certifications</p><h2>Credentials</h2></div><div id="certifications-list" class="timeline"></div></div>
+    </section>
+    <section class="section contact-section" id="contact">
+      <div class="wrap reveal">
+        <div class="contact-panel"><div><p class="eyebrow">Contact</p><h2>Let’s connect.</h2><p id="contact-intro"></p><div class="action-row"><a class="button primary" data-email>Send an email</a><button type="button" class="button outline" id="copy-email">Copy email</button></div><p id="copy-status" class="copy-status" role="status"></p></div>
+          <div class="contact-details"><a data-email class="email-address" id="contact-email"></a><a data-github>GitHub profile</a><a data-linkedin>LinkedIn profile</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> <span id="footer-name">Ujjwal Singh</span></span><a href="#home">Back to top</a></div></footer>
+</body>
+</html>
